@@ -317,28 +317,37 @@ h1 em{font-size:1.08em;display:inline-block;transform:rotate(-2deg);padding-righ
 .sq .ph{aspect-ratio:1}
 .mesa .ph{aspect-ratio:942/1079}
 .gallery.hscroll .shot.mesa{aspect-ratio:942/1079}
-.feature{margin-bottom:28px}
-.feature .tilt{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(20px,4vw,48px);align-items:center;background:var(--paper);border-radius:28px;padding:16px;box-shadow:0 30px 60px -30px rgba(43,29,25,.6),0 0 0 1px rgba(122,46,69,.08)}
-.f-img{aspect-ratio:1;overflow:hidden;border-radius:20px;background:var(--cream)}
-.f-img img{width:100%;height:100%;object-fit:cover;transform:scale(1.7)}
-.f-txt{padding:10px clamp(4px,2vw,24px) 14px}
-.f-txt h3{font-size:clamp(2rem,4vw,3rem);line-height:1.02;letter-spacing:-.02em;margin:12px 0 10px;color:var(--wine)}
-.tag.spec{background:var(--sage);color:var(--ink);display:inline-block;margin:0;transform:none}
-.bizc{margin-top:16px;display:grid;gap:8px}
-.bizc li{padding:.6rem 1rem;border-radius:14px;background:var(--cream);font-size:.98rem}
-.bizc li:first-child{background:var(--wine);color:var(--cream-l)}
-.matcha{background:linear-gradient(160deg,#dcebe4,var(--sage))!important;justify-content:flex-end;min-height:260px}
-.matcha .mt{font-size:6.5rem;line-height:1;color:rgba(62,102,87,.35);padding:10px 8px 0;font-family:serif}
-.matcha h3{color:var(--sage-d)!important;margin-top:auto}
-.ticket{margin:30px auto 0;max-width:560px;background:var(--paper);border:2px dashed rgba(122,46,69,.45);border-radius:20px;padding:24px 28px;text-align:center;transform:rotate(-1deg)}
-.ticket .label{color:var(--wine)}
-.ticket ul{margin:14px 0 10px;display:grid;gap:8px}
-.ticket li{display:flex;align-items:baseline;gap:8px;font-size:1.1rem;font-weight:600}
-.ticket li i{flex:1;border-bottom:2px dotted rgba(122,46,69,.4);transform:translateY(-4px)}
-.ticket li b{color:var(--wine)}
-.ticket .tnote{font-size:.85rem;color:var(--taupe-d)}
 .revs{grid-template-columns:repeat(2,1fr)!important}
-@media (max-width:860px){.feature .tilt{grid-template-columns:1fr}.revs{grid-template-columns:1fr!important}}
+@media (max-width:860px){.revs{grid-template-columns:1fr!important}}
+
+/* carta completa */
+.brs{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-bottom:26px}
+.br{background:var(--paper);border-radius:28px;padding:clamp(22px,3vw,34px);box-shadow:0 24px 44px -26px rgba(43,29,25,.6),0 0 0 1px rgba(122,46,69,.08)}
+.br .row{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px}
+.br h3{font-family:var(--script);font-size:clamp(2.2rem,4vw,2.9rem);line-height:1;color:var(--wine)}
+.br .tag{font-size:1.05rem;margin:0}
+.br dl{margin:0}
+.br dl div{display:grid;grid-template-columns:86px 1fr;gap:12px;padding:10px 0;border-top:1px dashed rgba(122,46,69,.3)}
+.br dt{font-weight:700;color:var(--wine)}
+.br dd{margin:0}
+.br-l{background:var(--wine);color:var(--cream-l)}
+.br-l h3,.br-l dt{color:var(--cream)}
+.br-l .tag{background:var(--cream);color:var(--wine-d)}
+.br-l dl div{border-color:rgba(251,227,204,.35)}
+.carta{columns:3;column-gap:26px;margin-top:40px}
+.cc{break-inside:avoid;margin-bottom:26px;background:var(--paper);border-radius:var(--r);padding:20px 22px;box-shadow:0 0 0 1px rgba(122,46,69,.12)}
+.cc summary{font-family:var(--script);font-size:2rem;font-weight:700;line-height:1.1;color:var(--wine);cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;min-height:44px}
+.cc summary::-webkit-details-marker{display:none}
+.cc summary::after{content:"";flex:none;width:10px;height:10px;margin:0 4px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg);transition:transform .25s var(--ease)}
+.cc[open] summary::after{transform:rotate(-135deg)}
+.cn{font-size:.9rem;color:var(--taupe-d);margin-bottom:6px}
+.cc li{display:flex;align-items:baseline;gap:8px;padding:5px 0;line-height:1.35;font-size:1rem}
+.cc li i{flex:1;min-width:14px;border-bottom:2px dotted rgba(122,46,69,.35);transform:translateY(-3px)}
+.cc li b{flex:none;color:var(--wine);white-space:nowrap}
+.cc li small{display:block;font-size:.85rem;color:var(--taupe-d)}
+.cc .cg{font-size:.9rem;font-weight:700;color:var(--sage-d);padding-top:14px}
+@media (max-width:1020px){.carta{columns:2}}
+@media (max-width:760px){.brs{grid-template-columns:1fr}.carta{columns:1}.cc{margin-bottom:14px;padding:12px 18px}}
 
 /* responsive */
 @media (max-width:1020px){
@@ -511,30 +520,31 @@ h1 em{font-size:1.08em;display:inline-block;transform:rotate(-2deg);padding-righ
   <div class="wrap">
     <div class="sec-head">
       <span class="kicker rv">menú</span>
-      <h2 class="rv" style="--dl:.06s">Brunch de <em>bizcochos</em> y mucho más</h2>
-      <p class="rv" style="--dl:.12s">Los bizcochos caseros junto con los smoothies y zumos naturales, ofrecen una explosión de sabores.</p>
+      <h2 class="rv" style="--dl:.06s">Nuestra <em>carta</em> al completo</h2>
+      <p class="rv" style="--dl:.12s">Brunch, tostadas, bagels, bowls y dulces, con café de siempre, matcha, chai y smoothies para acompañar.</p>
     </div>
-    <article class="feature rv">
-      <div class="tilt">
-        <div class="f-img"><img src="assets/foto-05.jpg" width="960" height="1200" loading="lazy" alt="Bizcocho cubierto de pistacho en un plato, junto a un bollo, un café y un batido sobre una mesa plegable de madera" style="transform-origin:34% 96%"></div>
-        <div class="f-txt">
-          <span class="tag spec">Nuestra especialidad</span>
-          <h3>Bizcocho de pistacho</h3>
-          <p>Puedes elegir entre todos estos bizcochos para tu brunch.</p>
-          <ul class="bizc"><li><b>Bizcocho de pistacho</b>, nuestra especialidad</li><li>Bizcocho de plátano y chocolate</li><li>Bizcocho de naranja</li><li>Bizcocho de zanahoria</li></ul>
-        </div>
-      </div>
-    </article>
+    <div class="brs">
+      <article class="br br-l rv"><div class="row"><h3>Brunch Lula</h3><span class="tag">18 €</span></div>
+        <dl><div><dt>Café</dt><dd>Expreso, café con leche, infusión, cappuccino o americano</dd></div><div><dt>Zumo</dt><dd>Limonada o naranja</dd></div><div><dt>Tostada</dt><dd>Salmón, burrata y aguacate<br>Queso, huevos y salmón<br>Aguacate, salmón y huevos</dd></div><div><dt>Yogur</dt><dd>Con frutas del tiempo y avena</dd></div><div><dt>Dulce</dt><dd>Pancakes o brownie</dd></div></dl></article>
+      <article class="br rv" style="--dl:.08s"><div class="row"><h3>Brunch Básico</h3><span class="tag">13 €</span></div>
+        <dl><div><dt>Café</dt><dd>Americano, expreso, café con leche o infusión</dd></div><div><dt>Zumo</dt><dd>Naranja</dd></div><div><dt>Tostada</dt><dd>Aguacate, tomate o hummus</dd></div><div><dt>Yogur</dt><dd>Con frutas del tiempo y avena</dd></div><div><dt>Bizcocho</dt><dd>Zanahoria</dd></div></dl></article>
+    </div>
     <div class="dishes">
-      <article class="dish rv"><div class="tilt"><div class="arch"><img src="assets/foto-12.jpg" width="960" height="1200" loading="lazy" alt="Shakshuka en sartén de hierro con pan y tomate"></div><div class="row"><h3>Shakshuka</h3><span class="tag">8,50 €</span></div><p>Desde el comienzo tuvimos la ilusión de innovar con platos como Shakshuka y estamos dispuestos a apostar con más recetas nuevas y emocionantes.</p></div></article>
-      <article class="dish rv" style="--dl:.08s"><div class="tilt"><div class="arch"><img src="assets/foto-10.jpg" width="810" height="1440" loading="lazy" alt="Batido de frutos rojos con pajita de rayas" style="object-position:50% 52%"></div><div class="row"><h3>Smoothies y zumos</h3><span class="tag">6,50 €</span></div><p>Smoothies y zumos naturales, de frutos rojos o rosados, con pajita de rayas. El precio es el de los batidos.</p></div></article>
-      <article class="dish rv" style="--dl:.16s"><div class="tilt matcha"><div class="mt" aria-hidden="true">抹</div><div class="row"><h3>Té matcha</h3></div><p>Sumérgete en el mundo del té matcha y descubre todo lo que puede ofrecerte.</p></div></article>
+      <article class="dish rv"><div class="tilt"><div class="arch"><img src="assets/foto-12.jpg" width="960" height="1200" loading="lazy" alt="Shakshuka en sartén de hierro con pan y tomate"></div><div class="row"><h3>Shakshuka</h3><span class="tag">9 €</span></div><p>Con huevo, tomate y queso.</p></div></article>
+      <article class="dish rv" style="--dl:.08s"><div class="tilt"><div class="arch"><img src="assets/foto-10.jpg" width="810" height="1440" loading="lazy" alt="Batido de frutos rojos con pajita de rayas" style="object-position:50% 52%"></div><div class="row"><h3>Smoothies</h3><span class="tag">6,50 €</span></div><p>De fresa, mango, piña o frutos del bosque, solos o combinados.</p></div></article>
+      <article class="dish rv" style="--dl:.16s"><div class="tilt"><div class="arch"><img src="assets/foto-05.jpg" width="960" height="1200" loading="lazy" alt="Bizcocho cubierto de pistacho en un plato, junto a un bollo, un café y un batido" style="transform-origin:34% 96%;object-position:50% 100%"></div><div class="row"><h3>Bizcochos caseros</h3><span class="tag">4,50 €</span></div><p>Pregunta por el sabor del día.</p></div></article>
     </div>
-    <aside class="ticket rv" aria-label="Precios orientativos">
-      <p class="label">Precios orientativos, confirma en el local</p>
-      <ul><li><span>Brunch</span><i></i><b>13 €</b></li><li><span>Shakshuka</span><i></i><b>8,50 €</b></li><li><span>Batidos</span><i></i><b>6,50 €</b></li></ul>
-      <p class="tnote">Precios tomados de directorios, no de su web. El resto del menú se confirma en el local.</p>
-    </aside>
+    <div class="carta">
+      <details class="cc" open><summary>Cafés</summary><ul><li><span>Expreso</span><i></i><b>2,50 €</b></li><li><span>Doble expreso</span><i></i><b>2,80 €</b></li><li><span>Cortado</span><i></i><b>2,50 €</b></li><li><span>Americano</span><i></i><b>2,50 €</b></li><li><span>Café con leche</span><i></i><b>2,60 €</b></li><li><span>Café con leche vegetal<small>Avena, soja o almendras</small></span><i></i><b>2,70 €</b></li><li><span>Latte macchiato</span><i></i><b>3,20 €</b></li><li><span>Mocca</span><i></i><b>3,20 €</b></li><li><span>Flat white</span><i></i><b>3,20 €</b></li><li><span>Cappuccino</span><i></i><b>3,50 €</b></li><li><span>Iced latte</span><i></i><b>3,80 €</b></li><li><span>Café de pistacho</span><i></i><b>4,00 €</b></li><li><span>Café Lula con helado<small>De vainilla o pistacho</small></span><i></i><b>4,00 €</b></li><li><span>Bombón</span><i></i><b>3,00 €</b></li><li><span>Colacao</span><i></i><b>3,00 €</b></li><li><span>Infusiones</span><i></i><b>3,00 €</b></li></ul></details>
+      <details class="cc" open><summary>Matcha</summary><ul><li><span>Matcha latte</span><i></i><b>3,50 €</b></li><li><span>Matcha con leche de coco</span><i></i><b>4,20 €</b></li><li><span>Matcha vainilla</span><i></i><b>4,20 €</b></li><li><span>Matcha cloud</span><i></i><b>4,20 €</b></li><li><span>Matcha fresa</span><i></i><b>5,00 €</b></li><li><span>Matcha mango</span><i></i><b>5,00 €</b></li><li><span>Matcha jengibre</span><i></i><b>5,00 €</b></li></ul></details>
+      <details class="cc" open><summary>Chai y lattes</summary><ul><li><span>Chai latte</span><i></i><b>3,50 €</b></li><li><span>Chai latte vainilla</span><i></i><b>3,50 €</b></li><li><span>Red velvet latte</span><i></i><b>4,50 €</b></li><li><span>Dirty chai<small>Con expreso</small></span><i></i><b>4,80 €</b></li></ul></details>
+      <details class="cc" open><summary>Smoothies</summary><p class="cn">Con leche vegetal, 0,50 € más</p><ul><li><span>Fresa</span><i></i><b>6,50 €</b></li><li><span>Fresa y plátano</span><i></i><b>6,50 €</b></li><li><span>Mango</span><i></i><b>6,50 €</b></li><li><span>Mango y naranja</span><i></i><b>6,50 €</b></li><li><span>Piña</span><i></i><b>6,50 €</b></li><li><span>Piña y plátano</span><i></i><b>6,50 €</b></li><li><span>Piña y coco</span><i></i><b>6,50 €</b></li><li><span>Frutos del bosque</span><i></i><b>6,50 €</b></li></ul></details>
+      <details class="cc" open><summary>Tostadas</summary><p class="cn">Todas tienen opción sin gluten</p><ul><li class="cg">Simples</li><li><span>Tomate</span><i></i><b>4,00 €</b></li><li><span>Jamón</span><i></i><b>5,50 €</b></li><li><span>Huevos revueltos</span><i></i><b>5,50 €</b></li><li><span>Aguacate y tomate</span><i></i><b>6,00 €</b></li><li><span>Hummus</span><i></i><b>6,00 €</b></li><li class="cg">Mixtas</li><li><span>Tomate y jamón</span><i></i><b>6,50 €</b></li><li><span>Aguacate y tomate</span><i></i><b>6,50 €</b></li><li><span>Queso y salmón</span><i></i><b>6,50 €</b></li><li><span>Bacon y huevos</span><i></i><b>7,00 €</b></li><li><span>Aguacate y huevos</span><i></i><b>7,00 €</b></li><li><span>Queso y jamón</span><i></i><b>7,00 €</b></li><li><span>Aguacate y salmón</span><i></i><b>7,50 €</b></li><li class="cg">Completas</li><li><span>Tomate, huevos y salmón</span><i></i><b>8,00 €</b></li><li><span>Queso, huevos y salmón</span><i></i><b>8,00 €</b></li><li><span>Burrata, huevos y salmón</span><i></i><b>9,00 €</b></li><li><span>Pollo, queso fundido y pesto</span><i></i><b>9,00 €</b></li><li class="cg">Dulces</li><li><span>Queso y miel</span><i></i><b>5,00 €</b></li><li><span>Crema de cacahuete y plátano</span><i></i><b>7,00 €</b></li><li><span>Pistacho y arándanos</span><i></i><b>7,00 €</b></li></ul></details>
+      <details class="cc" open><summary>Sándwiches y bagels</summary><ul><li><span>Sándwich mixto<small>Jamón y queso</small></span><i></i><b>5,50 €</b></li><li><span>Sándwich de salmón, queso y espinacas</span><i></i><b>7,00 €</b></li><li><span>Sándwich de pollo y queso</span><i></i><b>7,50 €</b></li><li><span>Sándwich de pollo, aguacate y tomate</span><i></i><b>8,00 €</b></li><li><span>Bagel vegano<small>Tofu, tomate y canónigos</small></span><i></i><b>7,00 €</b></li><li><span>Bagel de aguacate<small>Huevo, espinaca y tomate</small></span><i></i><b>7,00 €</b></li><li><span>Bagel con salmón<small>Burrata y espinacas</small></span><i></i><b>7,00 €</b></li></ul></details>
+      <details class="cc" open><summary>Bowls</summary><ul><li><span>Yogur con avena y frutas de temporada, S</span><i></i><b>6,50 €</b></li><li><span>Yogur con avena y frutas de temporada, XL</span><i></i><b>9,50 €</b></li><li><span>Aguacate y salmón<small>Tomate cherry, quinoa, perejil y salsa ponzu</small></span><i></i><b>10,00 €</b></li><li><span>Arroz integral y mango<small>Dátiles, zanahoria rallada, semillas de calabaza y salsa chili mango</small></span><i></i><b>10,00 €</b></li></ul></details>
+      <details class="cc" open><summary>Dulces</summary><ul><li><span>Tortitas<small>Miel, frutas de temporada, nata y chocolate</small></span><i></i><b>9,00 €</b></li><li><span>Tartas</span><i></i><b>5,50 €</b></li><li><span>Bizcochos caseros</span><i></i><b>4,50 €</b></li><li><span>Croissant de pistacho</span><i></i><b>3,80 €</b></li><li><span>Croissant de fresas con crema Lotus</span><i></i><b>3,80 €</b></li><li><span>Roll de canela</span><i></i><b>3,30 €</b></li><li><span>Roll de pistacho</span><i></i><b>3,30 €</b></li><li><span>Croissant integral</span><i></i><b>3,00 €</b></li><li><span>Napolitana</span><i></i><b>3,00 €</b></li><li><span>Muffins</span><i></i><b>3,00 €</b></li></ul></details>
+      <details class="cc" open><summary>Otras bebidas</summary><ul><li><span>Zumo de naranja</span><i></i><b>4,00 €</b></li><li><span>Limonada</span><i></i><b>3,50 €</b></li><li><span>Coca-Cola</span><i></i><b>3,00 €</b></li><li><span>Fritz-Kola</span><i></i><b>4,00 €</b></li><li><span>Agua</span><i></i><b>2,50 €</b></li><li><span>Agua con gas</span><i></i><b>3,00 €</b></li><li><span>Tercio</span><i></i><b>3,50 €</b></li><li><span>Botellín</span><i></i><b>3,50 €</b></li><li><span>Vino</span><i></i><b>4,00 €</b></li><li><span>Vermut</span><i></i><b>4,00 €</b></li><li><span>Tinto de verano</span><i></i><b>4,00 €</b></li><li><span>Aperol Spritz</span><i></i><b>8,00 €</b></li><li><span>Copas</span><i></i><b>8,00 €</b></li></ul></details>
+    </div>
     <p class="note rv">Más recetas y novedades en <a href="https://www.instagram.com/lulacafelavapies" target="_blank" rel="noopener">su Instagram</a>.</p>
   </div>
 </section>
@@ -638,7 +648,7 @@ h1 em{font-size:1.08em;display:inline-block;transform:rotate(-2deg);padding-righ
         <p><a href="https://www.google.com/maps/search/?api=1&amp;query=Caf%C3%A9+Lula+C%2F+Lavapi%C3%A9s+11+Madrid" target="_blank" rel="noopener">Cómo llegar</a></p>
       </div>
     </div>
-    <p class="legal">Fotografías de la cuenta de Instagram de Café Lula. Precios orientativos, confirma en el local.</p>
+    <p class="legal">Fotografías de la cuenta de Instagram de Café Lula.</p>
   </div>
 </footer>
 
@@ -668,6 +678,11 @@ burger.addEventListener('click',function(){var o=nav.classList.toggle('open');bu
 $$('a',nav).forEach(function(a){a.addEventListener('click',closeNav)});
 addEventListener('keydown',function(e){if(e.key==='Escape')closeNav()});
 document.addEventListener('click',function(e){if(!nav.contains(e.target)&&!burger.contains(e.target))closeNav()});
+
+/* carta: en móvil se abre por secciones */
+var ccs=$$('.cc');
+if(matchMedia('(max-width:760px)').matches)ccs.forEach(function(d,i){if(i)d.open=false});
+ccs.forEach(function(d){d.addEventListener('toggle',function(){if(window.ScrollTrigger)window.ScrollTrigger.refresh()})});
 
 /* abierto ahora (Europe/Madrid, horario de la bio de Instagram) */
 var H={0:[540,1080],1:[480,1080],2:[480,960],3:[480,960],4:[480,1080],5:[480,1080],6:[540,1080]};
