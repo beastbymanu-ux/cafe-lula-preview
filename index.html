@@ -6,7 +6,7 @@
 <title>Café Lula · Brunch y desayunos en Lavapiés, Madrid</title>
 <meta name="description" content="Café Lula, cafetería de brunch y desayunos en la calle Lavapiés 11, Madrid, junto al metro Tirso de Molina. Opciones sin gluten y vegetarianas, ambiente relajado. Reserva por WhatsApp al 657 098 873.">
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#FBE3CC">
+<meta name="theme-color" content="#98BBAC">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_ES">
 <meta property="og:site_name" content="Café Lula">
@@ -419,6 +419,27 @@ h1 em{font-size:1.08em;display:inline-block;transform:rotate(-2deg);padding-righ
 .book-alt a{color:var(--taza-t);font-weight:700}
 @media (max-width:1020px){.facts ul{grid-template-columns:repeat(3,1fr);gap:26px 12px}}
 @media (max-width:760px){.diet{grid-template-columns:1fr}.book{grid-template-columns:1fr}.sched td.k{padding-left:10px}}
+/* cambio 29-12: fondo de la web en el verde de la taza y el plato (tarjetas claras para leer bien) */
+:root{--fondo:#B7D2C7;--fondo-l:#C5DBD2}
+body,.intro,.hours{background:var(--fondo)}
+.gallery{background:linear-gradient(180deg,var(--fondo),var(--fondo-l))}
+.menu,.where{background:var(--fondo-l)}
+.hero{background:radial-gradient(900px 600px at 82% 30%,rgba(255,255,255,.28),transparent 62%),linear-gradient(180deg,var(--taza) 0%,var(--fondo) 100%)}
+.top.solid{background:rgba(183,210,199,.94)}
+.now{background:var(--paper)}
+.sched tr.today th,.sched tr.today td{background:rgba(255,250,244,.75)}
+.hero .kicker,.hero h1 em,.sec-head .kicker,.sec-head h2 em,.intro .kicker,.intro h2 em,.hours .kicker,.hours h2 em,.where .kicker,.where h2 em{color:var(--taza-t)}
+.hero .lead,.intro .txt p,.sec-head p,.src,.sched td,.sched thead th{color:#3a2a24}
+.sched td.k,.sched tr.today th,.sched tr.today td{color:var(--olive-d)}
+.sched th,.sched td{border-bottom-color:rgba(30,53,45,.35)}
+.btn-olive{background:var(--paper);color:var(--taza-t)}
+.now .btn-olive{background:var(--taza)}
+.btn-line{border-color:var(--taza-t);color:var(--taza-t)}
+.btn-line:hover{background:var(--paper)}
+.burger{background:var(--paper)}
+.brand b,.gallery .kicker,.gallery h2 em{color:var(--taza-t)}
+@media (max-width:1020px){.nav{background:var(--fondo)}}
+@media (max-width:860px){.mbar{background:rgba(183,210,199,.96)}}
 </style>
 <noscript><style>.rv{opacity:1!important;transform:none!important}.mask{clip-path:none!important}</style></noscript>
 </head>
